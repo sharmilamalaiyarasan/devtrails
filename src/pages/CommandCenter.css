@@ -1,0 +1,99 @@
+.admin-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.stat-box {
+  padding: 8px;
+}
+
+.stat-box h2 {
+  font-size: 2.8rem;
+  margin: 4px 0;
+}
+
+.small { font-size: 0.75rem; font-weight: 700; }
+
+.zone-grid-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.zone-item {
+  padding: 24px;
+  background: var(--glass);
+  border-radius: 12px;
+  border-left: 4px solid var(--text-dim);
+}
+
+.zone-item.critical { border-color: var(--danger); }
+.zone-item.stable { border-color: var(--success); }
+
+.zone-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.zone-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.mini-chart {
+  height: 4px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 2px;
+}
+
+.mini-chart div { height: 100%; border-radius: 2px; }
+
+.alerts-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+}
+
+.alerts-table th {
+  text-align: left;
+  padding: 16px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.alerts-table td {
+  padding: 20px 16px;
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 0.9rem;
+}
+
+.badge-outline {
+  padding: 4px 12px;
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.btn-table {
+  background: var(--glass-bright);
+  border: 1px solid var(--glass-border);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btn-table:hover { background: var(--accent); border-color: var(--accent); }
